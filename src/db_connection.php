@@ -1,6 +1,4 @@
 <?php
-declare(strict_types=1);
-
 function getDatabaseConnection(): PDO
 {
     static $pdo = null;
